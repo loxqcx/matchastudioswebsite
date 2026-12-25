@@ -13,15 +13,15 @@
 export const TEAM_MEMBERS = [
   {
     discordId: "1488208544581816462",
-    role: "Founder",
+    role: "CEO",
     rank: 1,
-    fallbackName: "Founder"
+    fallbackName: "CEO"
   },
   {
     discordId: "1312135134165729394",
-    role: "CEO",
+    role: "COO",
     rank: 2,
-    fallbackName: "CEO"
+    fallbackName: "COO"
   },
   {
     discordId: "329678004382990337",
