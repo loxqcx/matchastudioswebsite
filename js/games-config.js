@@ -42,5 +42,17 @@ const GAMES = [
     placeId: 131336586926984,
     link: "https://www.roblox.com/games/131336586926984/Roll-a-GIANT-Scrap-Ball#!/game-instances",
     ctaText: "Play now"
+  },
+  {
+    description: "Become the tsunami and sweep up pets.",
+    placeId: 89493375103720,
+    link: "https://www.roblox.com/games/89493375103720/Be-a-Tsunami-for-Pets",
+    ctaText: "Play now"
+  },
+  {
+    description: "Raise your very own celebrity.",
+    placeId: 94091099585544,
+    link: "https://www.roblox.com/games/94091099585544/Raise-Your-Celebrity",
+    ctaText: "Play now"
   }
 ];
